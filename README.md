@@ -59,6 +59,7 @@ My field engineering experience also includes installation and maintenance of in
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge" />
   <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge" />
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge" />
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=for-the-badge" />
   <br />
   <img alt="Linux" src="https://img.shields.io/badge/Linux-1E293B?style=for-the-badge" />
   <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge" />
@@ -98,6 +99,20 @@ My field engineering experience also includes installation and maintenance of in
 <p><a href="https://github.com/kevin-coder25/bankmanagementsystem">Explore the project →</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🌌 Lunaria-GNOME</h3>
+<p>A translucent "cosmic glass" desktop theme for GNOME 48–51, with custom Shell extensions for window animations, dock zoom and a calendar widget.</p>
+<p><strong>GNOME Shell · GTK · JavaScript · CSS</strong></p>
+<p><a href="https://github.com/kevin-coder25/Lunaria-GNOME">Explore the theme →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🧩 Antigravity Stack</h3>
+<p>An open-source set of plugin manifests, MCP servers and setup scripts for AI-assisted development, video and voiceover work in Google Antigravity.</p>
+<p><strong>MCP · Python · Bash · AI tooling</strong></p>
+<p><a href="https://github.com/kevin-coder25/antigravity-stack">Explore the stack →</a></p>
+</td>
+</tr>
 </table>
 
 ### 📚 Certifications & learning
@@ -116,6 +131,8 @@ My field engineering experience also includes installation and maintenance of in
 
 - [C++ projects](https://github.com/kevin-coder25/projects-C-)
 - [Object-oriented programming](https://github.com/kevin-coder25/oop_C-)
+- [C++ practice, Semester I](https://github.com/kevin-coder25/practice-C-)
+- [My first C++ programs](https://github.com/kevin-coder25/my-first-project)
 - [Python practice](https://github.com/kevin-coder25/python)
 
 </details>
