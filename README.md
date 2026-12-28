@@ -122,16 +122,16 @@ Installed and maintained tank level indication and fire alarm systems in line wi
 ### 📚 Certifications & learning
 
 - **National CERT Certified SOC Analyst (NCSA), Fundamentals** — National CERT of Pakistan, December 2026
-- Introduction to CIP: From IT to OT — OPSWAT Academy, September 2026
-- LFS101: Introduction to Linux — The Linux Foundation, October 2026
+- [Introduction to CIP: From IT to OT](https://learn.opswatacademy.com/certificate/b45iFXJrSg) — OPSWAT Academy, September 2026
+- [LFS101: Introduction to Linux](https://www.credly.com/badges/e156e058-8d46-41c5-85f4-261c719c5c93) — The Linux Foundation, October 2026
 - Networking Basics — Cisco Networking Academy, July 2026
-- Deloitte Australia Cyber Job Simulation — Forage, July 2026
-- Introduction to Cybersecurity — Cisco, May 2026
-- Foundations of Cybersecurity — Google, December 2025
-- Introduction to Kali Linux Basics — Simplilearn, September 2026
-- C++ Essentials 1 — Cisco, May 2026
-- Introduction to Modern AI — Cisco, June 2026
-- Certificate of Participation — AIHackathon, Karachi Regional Technical Evaluation
+- [Deloitte Australia Cyber Job Simulation](https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/E9pA6qsdbeyEkp3ti_9PBTqmSxAf6zZTseP_6a375e86038248fd57d172e4_1784550344747_completion_certificate.pdf) — Forage, July 2026
+- [Introduction to Cybersecurity](https://www.credly.com/badges/14704159-1017-45a3-95de-1fe59487b41a) — Cisco, May 2026
+- [Foundations of Cybersecurity](https://www.coursera.org/account/accomplishments/verify/1KPNY1SLFUHN) — Google, December 2025
+- [Introduction to Kali Linux Basics](https://simpli-web.app.link/e/Dpf237AjM6b) — Simplilearn, September 2026
+- [C++ Essentials 1](https://www.credly.com/badges/f997ccc6-a099-4016-a483-d394dbb27f69) — Cisco, May 2026
+- [Introduction to Modern AI](https://www.credly.com/badges/35c81e7f-8e3c-400a-814c-8b2da65c11c3) — Cisco, June 2026
+- [Certificate of Participation](https://aihackathon.cognix-pk.com/certificate/414W-BVR7-RC1Y) — AIHackathon, Karachi Regional Technical Evaluation
 
 **Developing toward:** protecting critical infrastructure, SOC operations, and digital forensics, supported by Linux labs and programming practice.
 
