@@ -121,10 +121,16 @@ Installed and maintained tank level indication and fire alarm systems in line wi
 
 ### 📚 Certifications & learning
 
-- Foundations of Cybersecurity
-- Introduction to Kali Linux Basics
-- C++ Essentials 1
-- Introduction to Modern AI
+- **National CERT Certified SOC Analyst (NCSA), Fundamentals** — National CERT of Pakistan, December 2026
+- Introduction to CIP: From IT to OT — OPSWAT Academy, September 2026
+- LFS101: Introduction to Linux — The Linux Foundation, October 2026
+- Networking Basics — Cisco Networking Academy, July 2026
+- Deloitte Australia Cyber Job Simulation — Forage, July 2026
+- Introduction to Cybersecurity — Cisco, May 2026
+- Foundations of Cybersecurity — Google, December 2025
+- Introduction to Kali Linux Basics — Simplilearn, September 2026
+- C++ Essentials 1 — Cisco, May 2026
+- Introduction to Modern AI — Cisco, June 2026
 - Certificate of Participation — AIHackathon, Karachi Regional Technical Evaluation
 
 **Developing toward:** protecting critical infrastructure, SOC operations, and digital forensics, supported by Linux labs and programming practice.
