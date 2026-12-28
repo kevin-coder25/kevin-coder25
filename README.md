@@ -30,11 +30,14 @@ I'm pursuing a **BS in Digital Forensics and Cybersecurity at Hamdard University
 ### 💼 Professional background
 
 **IT Support and Cybersecurity Supervisor**  
-Pakistan Navy – Ship Building Dockyard · **March 2019–present**
+Pakistan Navy – Ship Building Dockyard · **April 2023–present**
 
 Network administration, domain management, device support, and software/hardware troubleshooting. As a CERT team member, I contribute to cybersecurity policy implementation, compliance auditing, and documentation that supports secure operations and continuity.
 
-My field engineering experience also includes installation and maintenance of industrial instrumentation and safety systems, alongside industrial network diagnostics and troubleshooting.
+**Field Engineer / Technician**  
+Pakistan Navy – Ship Building Dockyard · **February 2019–April 2023**
+
+Installed and maintained tank level indication and fire alarm systems in line with safety requirements, managed industrial networks to keep connectivity stable, and ran diagnostics and field troubleshooting to restore systems safely.
 
 ### 🎓 Education
 
